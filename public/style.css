@@ -1,0 +1,166 @@
+html {
+  background-color: #e4e9fd;
+  background-image: url("data:image/svg+xml,<svg id='patternId' width='100%' height='100%' xmlns='http://www.w3.org/2000/svg'><defs><pattern id='a' patternUnits='userSpaceOnUse' width='30' height='30' patternTransform='scale(2) rotate(0)'><rect x='0' y='0' width='100%' height='100%' fill='%2315171eff'/><path d='M0 22.5h30v15H0zm15-15h30v15H15m-30-15h30v15h-30zm15-15h30v15H0z'  stroke-width='1' stroke='hsla(47,80.9%,61%,1)' fill='none'/></pattern></defs><rect width='800%' height='800%' transform='translate(0,0)' fill='url(%23a)'/></svg>");
+  min-height: 1000px;
+  font-family: "helvetica neue";
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: stretch;
+  min-height: 95vh;
+}
+
+main {
+  text-align: center;
+  flex: 1 0 auto;
+}
+
+h1 {
+  padding: 10px;
+  font-size: 24px;
+  margin: 0;
+}
+
+/* Container for all 3 boxes */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 20px;
+}
+
+/* Each to-do category box */
+.box {
+  flex: 1 1 300px;
+  max-width: 400px;
+  margin: 20px 10px;
+  background: white;
+  border-radius: 5px;
+  box-shadow: 5px 5px 15px -5px rgba(0, 0, 0, 0.3);
+}
+
+/* Section-specific heading colors */
+#today h1 {
+  background-color: #ecc94bff; /* yellow */
+  color: white;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+
+#weekly h1 {
+  background-color: #ecc94bff; /* green */
+  color: white;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+
+#monthly h1 {
+  background-color: #ecc94bff; /* blue */
+  color: white;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+
+/* Item container */
+.item {
+  min-height: 70px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #f1f1f1;
+  padding: 0 10px;
+}
+
+.item:last-child {
+  border-bottom: 0;
+}
+
+/* Checkbox style */
+input[type="checkbox"] {
+  margin: 20px;
+  margin-left: 0;
+}
+
+/* Item text */
+p {
+  margin: 0;
+  padding: 20px 0;
+  font-size: 20px;
+  color: #ecc94bff;
+  flex-grow: 1;
+}
+
+/* Edit input field */
+input[type="text"] {
+  text-align: left;
+  height: 60px;
+  border: none;
+  background: transparent;
+  font-size: 20px;
+  font-weight: 200;
+  width: 80%;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  box-shadow: inset 0 -3px 0 0 #ecc94bff;
+}
+
+/* Placeholder style */
+::placeholder {
+  color: rgb(47, 45, 45);
+  opacity: 1;
+}
+
+/* Add button */
+button.add {
+  min-height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  border-color: transparent;
+  background-color: #ecc94bff;
+  color: #fff;
+  font-size: 30px;
+  border-width: 0;
+  cursor: pointer;
+}
+
+/* Edit form layout */
+form.edit {
+  display: flex;
+  flex-grow: 1;
+}
+
+/* Edit button */
+button.edit {
+  margin-left: 0px;
+  margin-right: 20px;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+/* Icon inside buttons */
+.icon {
+  height: 20px;
+}
+
+/* General form style */
+form {
+  text-align: center;
+  margin-left: 20px;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .box {
+    width: 90%;
+  }
+}
